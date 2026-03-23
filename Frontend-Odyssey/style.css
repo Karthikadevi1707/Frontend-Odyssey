@@ -1,0 +1,352 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: #f4f6f9;
+
+    color: #333;
+
+    animation: fadeIn 1s ease-in;
+}
+
+/* PAGE FADE ANIMATION */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+/* NAVBAR */
+
+.navbar {
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+
+    background: rgba(0, 0, 0, 0.6);
+
+    backdrop-filter: blur(10px);
+
+    color: white;
+
+    z-index: 1000;
+}
+
+.logo {
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar ul {
+
+    list-style: none;
+
+    display: flex;
+
+    gap: 25px;
+}
+
+.navbar a {
+
+    text-decoration: none;
+
+    color: white;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+
+    color: #00c6ff;
+}
+
+/* HERO */
+
+.hero {
+
+    height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)
+        ),
+        url("images/phone.jpeg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+.hero h1 {
+
+    font-size: 48px;
+
+    margin-bottom: 15px;
+}
+
+.hero p {
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+button {
+
+    padding: 14px 28px;
+
+    font-size: 16px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: linear-gradient(
+        45deg,
+        #007bff,
+        #00c6ff
+    );
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    transform: scale(1.05);
+
+    box-shadow:
+    0 6px 15px rgba(0,0,0,0.3);
+}
+
+button:active {
+
+    transform: scale(0.96);
+}
+
+/* SECTIONS */
+
+.section {
+
+    padding: 100px 20px;
+
+    text-align: center;
+
+    scroll-margin-top: 80px;
+}
+
+.section h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 40px;
+}
+
+/* CARDS */
+
+.cards {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.card {
+
+    background: white;
+
+    width: 260px;
+
+    border-radius: 14px;
+
+    padding: 15px;
+
+    box-shadow:
+    0 6px 18px rgba(0,0,0,0.1);
+
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+
+    transform: translateY(-12px) scale(1.03);
+
+    box-shadow:
+    0 14px 30px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+
+.card img {
+
+    width: 100%;
+
+    height: 170px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    margin-bottom: 12px;
+}
+
+/* TEXT */
+
+.card h3 {
+
+    font-size: 18px;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+
+    background:
+
+        linear-gradient(
+            45deg,
+            #007bff,
+            #00c6ff
+        );
+
+    color: white;
+}
+
+/* CONTACT FORM */
+
+.contact-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+form {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    width: 320px;
+
+    box-shadow:
+    0 6px 18px rgba(0,0,0,0.15);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+input,
+textarea {
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border: 1px solid #ccc;
+
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+
+    outline: none;
+
+    border-color: #007bff;
+}
+
+form button {
+
+    margin-top: 10px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+
+        font-size: 32px;
+    }
+
+    .hero p {
+
+        font-size: 18px;
+    }
+
+    .cards {
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+}
